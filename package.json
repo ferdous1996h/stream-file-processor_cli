@@ -1,0 +1,12 @@
+{
+  "name": "stream-file-processor_cli",
+  "version": "1.0.0",
+  "description": "A CLI tool that compresses, decompresses, and transforms files using Node streams.",
+  "license": "ISC",
+  "author": "Ferdous",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
